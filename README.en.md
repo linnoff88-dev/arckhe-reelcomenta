@@ -1,6 +1,6 @@
 # reelcomenta
 
-[![reelcomenta](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![reelcomenta](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-reelcomenta/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ reelcomenta is a command-line tool that takes the link of someone else's reel, T
 
 ## 📖 User guide
 
-Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-reelcomenta/guia/en/**
 
 ## The format
 

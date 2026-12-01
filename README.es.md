@@ -1,6 +1,6 @@
 # reelcomenta
 
-[![reelcomenta](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![reelcomenta](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-reelcomenta/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ reelcomenta es una herramienta de línea de comandos que toma el enlace de un re
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-reelcomenta/guia/es/**
 
 ## El formato
 
