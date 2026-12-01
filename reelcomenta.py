@@ -26,7 +26,7 @@ CFG = {
     "perfil_heygen": Path(os.environ.get("RC_PERFIL_HEYGEN", HOME / ".cache/ARCKHÉccbot/perfil-heygen")),
     "template_heygen": os.environ.get("RC_TEMPLATE_HEYGEN", "TEMPLATE-AVATAR16"),
     "portal_dados": Path(os.environ.get("RC_PORTAL_DADOS", HOME / "projetos/portal/src/data/courses.data.json")),
-    "capas": Path(os.environ.get("RC_CAPAS", HOME / ".cache/reelcomenta/capas")),
+    "capas": Path(os.environ.get("RC_CAPAS", HOME / ".cache/arckhe-reelcomenta/capas")),
     "musica_reserva": Path(os.environ.get("RC_MUSICA", HOME / "projetos/cardshorts/musicas/tensa.mp3")),
     "display": os.environ.get("RC_DISPLAY", ":99"),
 }
