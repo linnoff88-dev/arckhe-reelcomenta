@@ -43,8 +43,8 @@ Para o Claude Code ou o Codex, a skill está em [`skill/SKILL.md`](skill/SKILL.m
 ## Dependências
 
 - Python 3 com Pillow, PyYAML e OpenCV; ffmpeg; yt-dlp.
-- [cardshorts](https://github.com/linnoff88-dev/cardshorts): transcrição local com tempo por palavra e envio para o Telegram.
-- [explicavideos](https://github.com/linnoff88-dev/explicavideos): estúdio do HeyGen pelo navegador (sem API de geração) e leitura de status.
+- [cardshorts](https://github.com/linnoff88-dev/arckhe-cardshorts): transcrição local com tempo por palavra e envio para o Telegram.
+- [explicavideos](https://github.com/linnoff88-dev/arckhe-explicavideos): estúdio do HeyGen pelo navegador (sem API de geração) e leitura de status.
 - Caminhos por variável: `RC_CARDSHORTS`, `RC_EXPLICAVIDEOS`, `RC_PERFIL_HEYGEN`, `RC_TEMPLATE_HEYGEN`, `RC_PORTAL_DADOS`, `RC_CAPAS`, `RC_MUSICA`, `RC_DISPLAY`.
 
 ## Edições

@@ -1,6 +1,6 @@
 # reelcomenta
 
-[![reelcomenta](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-reelcomenta/guia/en/)
+[![reelcomenta](https://linnoff88-dev.github.io/arckhe-reelcomenta/guia/)](https://linnoff88-dev.github.io/arckhe-reelcomenta/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -43,8 +43,8 @@ For Claude Code or Codex, the skill is at [`skill/SKILL.md`](skill/SKILL.md): wi
 ## Dependencies
 
 - Python 3 with Pillow, PyYAML and OpenCV; ffmpeg; yt-dlp.
-- [cardshorts](https://github.com/linnoff88-dev/cardshorts): local transcription with per-word timing and delivery to Telegram.
-- [explicavideos](https://github.com/linnoff88-dev/explicavideos): HeyGen studio through the browser (no generation API) and status reader.
+- [cardshorts](https://github.com/linnoff88-dev/arckhe-cardshorts): local transcription with per-word timing and delivery to Telegram.
+- [explicavideos](https://github.com/linnoff88-dev/arckhe-explicavideos): HeyGen studio through the browser (no generation API) and status reader.
 - Paths via variables: `RC_CARDSHORTS`, `RC_EXPLICAVIDEOS`, `RC_PERFIL_HEYGEN`, `RC_TEMPLATE_HEYGEN`, `RC_PORTAL_DADOS`, `RC_CAPAS`, `RC_MUSICA`, `RC_DISPLAY`.
 
 ## Editions
