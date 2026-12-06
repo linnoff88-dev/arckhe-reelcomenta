@@ -6,7 +6,7 @@
 
 ## O que é
 
-O reelcomenta é uma ferramenta de linha de comando que pega o link de um reel, TikTok ou Short de outra pessoa e monta um vídeo vertical seu comentando aquele assunto. O vídeo original continua passando, com a música dele baixa. O seu avatar do HeyGen fala num canto da tela, os números da sua pesquisa aparecem num painel com a fonte, e o vídeo termina com uma pergunta e a chamada para os cursos gratuitos do https://linnoff88-dev.github.io/arckhe-reelcomenta. É para quem produz conteúdo e quer surfar num vídeo que já está circulando, sem gravar nada. Precisa de Python, ffmpeg, uma conta HeyGen com o seu avatar e dos projetos cardshorts e explicavideos.
+O reelcomenta é uma ferramenta de linha de comando que pega o link de um reel, TikTok ou Short de outra pessoa e monta um vídeo vertical seu comentando aquele assunto. O vídeo original continua passando, com a música dele baixa. O seu avatar do HeyGen fala num canto da tela, os números da sua pesquisa aparecem num painel com a fonte, e o vídeo termina com uma pergunta e a chamada para os cursos gratuitos do https://linnoff88-dev.github.io/arckhe-reelcomenta/ É para quem produz conteúdo e quer surfar num vídeo que já está circulando, sem gravar nada. Precisa de Python, ffmpeg, uma conta HeyGen com o seu avatar e dos projetos cardshorts e explicavideos.
 
 ## 📖 Guia de uso
 
